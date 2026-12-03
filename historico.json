@@ -2086,7 +2086,13 @@
       "semana_entrada": null,
       "data_entrada": "2026-08-10",
       "estado": "Em aberto",
-      "emails_enviados": [],
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
       "visitas": [],
       "notas": ""
     },
@@ -2229,6 +2235,11 @@
           "num": 2,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -2414,7 +2425,13 @@
       "semana_entrada": null,
       "data_entrada": "2026-08-10",
       "estado": "Em aberto",
-      "emails_enviados": [],
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
       "visitas": [],
       "notas": ""
     },
@@ -2695,6 +2712,11 @@
           "num": 1,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -2922,7 +2944,13 @@
       "semana_entrada": null,
       "data_entrada": "2026-08-10",
       "estado": "Em aberto",
-      "emails_enviados": [],
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
       "visitas": [],
       "notas": ""
     },
@@ -3060,6 +3088,11 @@
           "num": 2,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -3132,6 +3165,11 @@
           "num": 3,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -3225,6 +3263,11 @@
           "num": 1,
           "data": "2026-10-14",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -3529,6 +3572,11 @@
           "num": 1,
           "data": "2026-09-23",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -4132,6 +4180,11 @@
           "num": 1,
           "data": "2026-09-23",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -4308,6 +4361,11 @@
           "num": 3,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -4656,6 +4714,11 @@
           "num": 3,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -4904,6 +4967,11 @@
           "num": 1,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -5249,6 +5317,11 @@
           "num": 2,
           "data": "2026-11-04",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -5673,6 +5746,11 @@
           "num": 2,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -5951,6 +6029,11 @@
           "num": 2,
           "data": "2026-11-18",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -7184,6 +7267,11 @@
           "num": 2,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -7251,6 +7339,11 @@
           "num": 2,
           "data": "2026-11-18",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -7287,6 +7380,11 @@
           "num": 3,
           "data": "2026-11-04",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -7677,6 +7775,11 @@
           "num": 3,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -10841,6 +10944,11 @@
           "num": 3,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -11084,6 +11192,11 @@
           "num": 3,
           "data": "2026-11-18",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -11832,6 +11945,11 @@
           "num": 1,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -11858,6 +11976,11 @@
           "num": 1,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -11894,6 +12017,11 @@
           "num": 3,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -11930,6 +12058,11 @@
           "num": 3,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -11956,6 +12089,11 @@
           "num": 1,
           "data": "2026-10-08",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -12157,6 +12295,11 @@
           "num": 2,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -13877,6 +14020,11 @@
           "num": 3,
           "data": "2026-11-18",
           "assunto": "Nurturing Email 3"
+        },
+        {
+          "num": 4,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 4"
         }
       ],
       "visitas": [],
@@ -14006,6 +14154,11 @@
           "num": 2,
           "data": "2026-11-04",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -14063,6 +14216,11 @@
           "num": 2,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -14089,6 +14247,11 @@
           "num": 1,
           "data": "2026-10-14",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -14120,6 +14283,11 @@
           "num": 2,
           "data": "2026-11-04",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -14389,6 +14557,11 @@
           "num": 1,
           "data": "2026-10-28",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -14415,6 +14588,11 @@
           "num": 1,
           "data": "2026-10-28",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -14534,6 +14712,11 @@
           "num": 2,
           "data": "2026-11-11",
           "assunto": "Nurturing Email 2"
+        },
+        {
+          "num": 3,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 3"
         }
       ],
       "visitas": [],
@@ -14560,6 +14743,11 @@
           "num": 1,
           "data": "2026-11-04",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -14949,6 +15137,11 @@
           "num": 1,
           "data": "2026-11-25",
           "assunto": "Nurturing Email 1"
+        },
+        {
+          "num": 2,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 2"
         }
       ],
       "visitas": [],
@@ -14979,9 +15172,87 @@
       ],
       "visitas": [],
       "notas": ""
+    },
+    "joao::Tasca do Miraldo::Lisboa (Chiado)": {
+      "nome": "Tasca do Miraldo",
+      "tipo": "Tasca Tradicional",
+      "zona": "Lisboa (Chiado)",
+      "morada": "Rua das Flores 22, 1200-192 Lisboa",
+      "email_lead": "tascamiraldo@gmail.com",
+      "tel": "213 420 890",
+      "comercial": "João",
+      "canal_id": "joao",
+      "canal": "HORECA",
+      "prioridade": "Alta",
+      "tipologia_cliente": "Tasca & Fado",
+      "gancho": "Clientela local fiel que valoriza produto nacional autêntico.",
+      "semana_entrada": 49,
+      "data_entrada": "2026-12-03",
+      "estado": "Em aberto",
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
+      "visitas": [],
+      "notas": ""
+    },
+    "oscar::Museu d'Arte e Pastelaria::Porto (Miguel Bombarda)": {
+      "nome": "Museu d'Arte e Pastelaria",
+      "tipo": "Café / Pastelaria Artística",
+      "zona": "Porto (Miguel Bombarda)",
+      "morada": "Rua do Miguel Bombarda 94, 4050-379 Porto",
+      "email_lead": "museudarte@gmail.com",
+      "tel": "222 010 561",
+      "comercial": "Óscar",
+      "canal_id": "oscar",
+      "canal": "HORECA",
+      "prioridade": "Alta",
+      "tipologia_cliente": "Café / Pastelaria Artística",
+      "gancho": "Zona de galerias de arte. Pão de ló artesanal Ti'Piedade como objeto de culinária local.",
+      "semana_entrada": 49,
+      "data_entrada": "2026-12-03",
+      "estado": "Em aberto",
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
+      "visitas": [],
+      "notas": ""
+    },
+    "oscar::Tasca do Ze::Porto (Ribeira)": {
+      "nome": "Tasca do Ze",
+      "tipo": "Tasca Tradicional",
+      "zona": "Porto (Ribeira)",
+      "morada": "Rua da Boa Hora 72, 4050-093 Porto",
+      "email_lead": "tascadoze@gmail.com",
+      "tel": "222 003 456",
+      "comercial": "Óscar",
+      "canal_id": "oscar",
+      "canal": "HORECA",
+      "prioridade": "Alta",
+      "tipologia_cliente": "Tasca & Fado",
+      "gancho": "Tasca de bairro histórico. Clientela fiel que valoriza produto português artesanal.",
+      "semana_entrada": 49,
+      "data_entrada": "2026-12-03",
+      "estado": "Em aberto",
+      "emails_enviados": [
+        {
+          "num": 1,
+          "data": "2026-12-03",
+          "assunto": "Nurturing Email 1"
+        }
+      ],
+      "visitas": [],
+      "notas": ""
     }
   },
-  "ultima_atualizacao": "2026-11-25",
+  "ultima_atualizacao": "2026-12-03",
   "versao": "2.0",
   "templates_texto": {
     "restaurante": {
